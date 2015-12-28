@@ -3,7 +3,7 @@
 
 # 마일스톤 진행결과 요약
 - [2주차, 2015-12-26](https://github.com/Link413/KROMBACHER/wiki/2차-마일스톤-결과-요약)
-- [3주차, 2015-01-02](https://github.com/Link413/KROMBACHER/wiki/2차-마일스톤-결과-요약)
+- [3주차, 2015-01-02](https://github.com/Link413/KROMBACHER/wiki/3차-마일스톤-결과-요약)
 
 # 계획
 - [[일일회의|일일회의]]
