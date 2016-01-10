@@ -6,7 +6,8 @@
 
 # 마일스톤 진행결과 요약
 - [2주차, 2015-12-26](https://github.com/Link413/KROMBACHER/wiki/2차-마일스톤-결과-요약)
-- [3주차, 2015-01-02](https://github.com/Link413/KROMBACHER/wiki/3차-마일스톤-결과-요약)
+- [3주차, 2016-01-02](https://github.com/Link413/KROMBACHER/wiki/3차-마일스톤-결과-요약)
+- [4주차, 2016-01-10](https://github.com/Link413/KROMBACHER/wiki/4차-마일스톤-결과-요약)
 
 # Documents
 - [Gradle이 도데체 뭔그래들?](https://github.com/Link413/KROMBACHER/wiki/wtfgradle)
